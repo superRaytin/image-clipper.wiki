@@ -2,7 +2,7 @@ Welcome to the image-clipper wiki!
 
 ## Home
 
-- [Use with require.js](use-with-require.js)
+- [Use with require.js](use-via-AMD-or-CMD)
 
 ## Testing result
 - [client-side (Browser & Electron & NW.js)](client-side-testing-result)
